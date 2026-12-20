@@ -1,29 +1,5 @@
 {
   "titolo": "Ultima formazione",
-  "schieramento": {
-    "modulo": "4-2-3-1",
-    "portiere": "Bontempo Andrea",
-    "terzino_sx": "Truglio Tommaso",
-    "centrale_sx": "Truglio Giuseppe",
-    "centrale_dx": "Vilardo Samuele",
-    "terzino_dx": "Bontempo Massimiliano",
-    "punta": "Orlando Michele",
-    "mediano_sx": "Conti Canalaro Igor",
-    "mediano_dx": "Venuto Fernando",
-    "trequartista_sx": "Rhammady Benkhassi Younes",
-    "trequartista": "Campisi Eric",
-    "trequartista_dx": "Parafioriti Giuseppe Manuel"
-  },
-  "panchina": [
-    "De Francesco Marco",
-    "Serio Matteo",
-    "Serio Matteo",
-    "Serio Emanuele",
-    "El Idrissi Ali",
-    "Virgilio Marco",
-    "Campisi Basilio",
-    "Truglio Giuseppe Isidoro",
-    "Vicari Vincenzo",
-    "Truglio Salvatore"
-  ]
+  "schieramento": null,
+  "panchina": []
 }
